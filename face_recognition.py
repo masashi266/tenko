@@ -269,7 +269,7 @@ CREATE TABLE IF NOT EXISTS recognition (
     id INTEGER TEXT NOT NULL UNIQUE,
     name TEXT,
     timestamp TEXT,
-    日付 TEXT,
+    日付 TEXT
 )
 """)
 
@@ -290,3 +290,4 @@ conn.close()
 
 if __name__ == "__main__":
     main()
+
