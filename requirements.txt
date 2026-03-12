@@ -1,0 +1,14 @@
+stremlit
+Deepface
+os
+pandas
+sqlite3
+nampy
+whisper
+sounddevice
+scipy.io.wavfile
+gtts
+gTTS
+pygame
+time
+datetime
